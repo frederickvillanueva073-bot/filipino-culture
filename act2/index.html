@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Filipino Culture</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="sticky-top">
+
+    <nav class="navbar navbar-expand-lg bg-light">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                <img src="logo.png"
+                     alt="Filipino Culture Logo"
+                     class="logo">
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <div class="link navbar-nav ms-auto gap-lg-3 text-center">
+
+                    <a class="nav-link" href="#home">Home</a>
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                    <a class="nav-link" href="#categories">Categories</a>
+                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="#contact">Contact</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home-section py-5">
+
+        <div class="container py-4">
+
+            <div class="row align-items-center g-4">
+
+                <!-- Grid configuration 1 -->
+                <div class="col-12 col-lg-5">
+
+                    <p class="welcome-text mb-2">MABUHAY!</p>
+
+                    <h1 class="main-title">
+                        Discover Filipino Culture
+                    </h1>
+
+                    <p class="lead">
+                        Explore the colorful festivals, delicious food,
+                        meaningful traditions, and creative arts of the
+                        Filipino people.
+                    </p>
+
+                    <a href="#gallery"
+                       class="btn culture-button">
+
+                        View Gallery
+
+                    </a>
+
+                </div>
+
+                <!-- Grid configuration 2 -->
+                <div class="col-12 col-lg-7">
+
+                    <!-- CAROUSEL -->
+                    <div id="cultureCarousel"
+                         class="carousel slide"
+                         data-bs-ride="carousel">
+
+                        <div class="carousel-indicators">
+
+                            <button type="button"
+                                    data-bs-target="#cultureCarousel"
+                                    data-bs-slide-to="0"
+                                    class="active">
+                            </button>
+
+                            <button type="button"
+                                    data-bs-target="#cultureCarousel"
+                                    data-bs-slide-to="1">
+                            </button>
+
+                            <button type="button"
+                                    data-bs-target="#cultureCarousel"
+                                    data-bs-slide-to="2">
+                            </button>
+
+                        </div>
+
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+
+                                <img src="sinulog.jpg"
+                                     class="carousel-image"
+                                     alt="Sinulog Festival">
+
+                                <div class="carousel-caption">
+                                    <h2>Filipino Festivals</h2>
+                                    <p>Colorful celebrations filled with music and dance.</p>
+                                </div>
+
+                            </div>
+
+                            <div class="carousel-item">
+
+                                <img src="adobo.webp"
+                                     class="carousel-image"
+                                     alt="Filipino Adobo">
+
+                                <div class="carousel-caption">
+                                    <h2>Filipino Food</h2>
+                                    <p>Traditional dishes enjoyed by Filipino families.</p>
+                                </div>
+
+                            </div>
+
+                            <div class="carousel-item">
+
+                                <img src="batingaw.jpg"
+                                     class="carousel-image"
+                                     alt="Tinikling Dance">
+
+                                <div class="carousel-caption">
+                                    <h2>Filipino Traditions</h2>
+                                    <p>Traditions passed from one generation to another.</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev"
+                                type="button"
+                                data-bs-target="#cultureCarousel"
+                                data-bs-slide="prev">
+
+                            <span class="carousel-control-prev-icon"></span>
+
+                        </button>
+
+                        <button class="carousel-control-next"
+                                type="button"
+                                data-bs-target="#cultureCarousel"
+                                data-bs-slide="next">
+
+                            <span class="carousel-control-next-icon"></span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-4">
+
+                <span class="badge culture-badge">
+                    Categories
+                </span>
+
+                <h2 class="section-title mt-2">
+                    Explore Filipino Culture
+                </h2>
+
+                <p class="text-muted">
+                    Select a category to explore.
+                </p>
+
+            </div>
+
+            <div class="row g-3">
+
+                
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <h3>Festivals</h3>
+
+                        <a href="#festivals"
+                           class="btn btn-sm culture-outline">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <h3>Food</h3>
+
+                        <a href="#food"
+                           class="btn btn-sm culture-outline">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <h3>Traditions</h3>
+
+                        <a href="#traditions"
+                           class="btn btn-sm culture-outline">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <h3>Arts</h3>
+
+                        <a href="#arts"
+                           class="btn btn-sm culture-outline">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="gallery" class="gallery-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="badge culture-badge">
+                    12 Images
+                </span>
+
+                <h2 class="section-title mt-2">
+                    Filipino Culture Gallery
+                </h2>
+
+                <p class="text-muted">
+                    Click the Sinulog image to open the modal.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+             
+                <div class="col-12 col-sm-6 col-lg-4" id="festivals">
+
+                    <article class="card gallery-card h-100">
+
+                        <button class="image-button"
+                                type="button"
+                                data-bs-toggle="modal"
+                                data-bs-target="#sinulogModal">
+
+                            <img src="sinulog.jpg"
+                                 class="gallery-image"
+                                 alt="Sinulog Festival">
+
+                        </button>
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Festival
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Sinulog Festival
+                            </h3>
+
+                            <p class="card-text">
+                                A colorful Cebu festival known for street
+                                dancing and devotion to the Santo Niño.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="atiatihan.jpg"
+                             class="gallery-image"
+                             alt="Ati-Atihan Festival">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Festival
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Ati-Atihan Festival
+                            </h3>
+
+                            <p class="card-text">
+                                An Aklan festival featuring drums,
+                                dancing, and colorful costumes.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+               
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="pahiyas.jpg"
+                             class="gallery-image"
+                             alt="Pahiyas Festival">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Festival
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Pahiyas Festival
+                            </h3>
+
+                            <p class="card-text">
+                                Homes in Lucban are decorated with
+                                harvest products and colorful kiping.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-4" id="food">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="adobo.webp"
+                             class="gallery-image"
+                             alt="Filipino Adobo">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Food
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Adobo
+                            </h3>
+
+                            <p class="card-text">
+                                A popular Filipino dish cooked with
+                                vinegar, soy sauce, garlic, and spices.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+             
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="sinigang.jpg"
+                             class="gallery-image"
+                             alt="Filipino Sinigang">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Food
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Sinigang
+                            </h3>
+
+                            <p class="card-text">
+                                A sour Filipino soup prepared with
+                                vegetables, meat, or seafood.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+          
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="lechon.webp"
+                             class="gallery-image"
+                             alt="Filipino Lechon">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Food
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Lechon
+                            </h3>
+
+                            <p class="card-text">
+                                Roasted pig commonly served during
+                                fiestas and important celebrations.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="halohalo.jpg"
+                             class="gallery-image"
+                             alt="Filipino Halo-Halo">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Food
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Halo-Halo
+                            </h3>
+
+                            <p class="card-text">
+                                A cold dessert made with crushed ice,
+                                milk, sweet ingredients, and toppings.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+            
+                <div class="col-12 col-sm-6 col-lg-4" id="traditions">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="tinikling.jpg"
+                             class="gallery-image"
+                             alt="Tinikling Dance">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Tradition
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Tinikling
+                            </h3>
+
+                            <p class="card-text">
+                                A folk dance where performers move
+                                between two rhythmic bamboo poles.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+              
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="riceteraces.jpg"
+                             class="gallery-image"
+                             alt="Banaue Rice Terraces">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Heritage
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Rice Terraces
+                            </h3>
+
+                            <p class="card-text">
+                                The Ifugao rice terraces represent
+                                generations of farming and community.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+               
+                <div class="col-12 col-sm-6 col-lg-4" id="arts">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="barong.jpg"
+                             class="gallery-image"
+                             alt="Barong Tagalog">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Clothing
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Barong Tagalog
+                            </h3>
+
+                            <p class="card-text">
+                                A formal embroidered shirt representing
+                                Filipino identity and craftsmanship.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+           
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="jeep.jpg"
+                             class="gallery-image"
+                             alt="Filipino Jeepney">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Art
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Jeepney Art
+                            </h3>
+
+                            <p class="card-text">
+                                The jeepney is public transportation
+                                decorated with unique Filipino artwork.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+              
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <article class="card gallery-card h-100">
+
+                        <img src="parol.jpg"
+                             class="gallery-image"
+                             alt="Filipino Parol">
+
+                        <div class="card-body">
+
+                            <span class="badge culture-badge">
+                                Craft
+                            </span>
+
+                            <h3 class="card-title mt-2">
+                                Parol
+                            </h3>
+
+                            <p class="card-text">
+                                A star-shaped Christmas lantern
+                                symbolizing hope and celebration.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="about" class="py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-12 col-md-5">
+
+                    <img src="riceteraces.jpg" 
+                         class="about-image"
+                         alt="Filipino Heritage">
+
+                </div>
+
+               
+                <div class="col-12 col-md-7">
+
+                    <span class="badge culture-badge">
+                        About
+                    </span>
+
+                    <h2 class="section-title mt-2">
+                        Culture Connects Generations
+                    </h2>
+
+                    <p>
+                        Filipino culture is shaped by regional traditions,
+                        history, family, community, food, music, and art.
+                    </p>
+
+                    <p>
+                        This website presents a small collection of cultural
+                        practices and objects from different parts of the
+                        Philippines.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+   
+    <section id="contact" class="contact-section py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+             
+                <div class="col-12 col-lg-6">
+
+                    <h2>Contact Us</h2>
+
+                    <p>
+                        Send us a message if you have a Filipino
+                        cultural story or gallery suggestion.
+                    </p>
+
+                    <p>Email: culture@example.com</p>
+
+                </div>
+
+                <div class="col-12 col-lg-6">
+
+                    <form class="contact-form p-4">
+
+                        <div class="mb-3">
+
+                            <label for="name" class="form-label">
+                                Name
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="name"
+                                   placeholder="Enter your name">
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label for="email" class="form-label">
+                                Email
+                            </label>
+
+                            <input type="email"
+                                   class="form-control"
+                                   id="email"
+                                   placeholder="Enter your email">
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label for="message" class="form-label">
+                                Message
+                            </label>
+
+                            <textarea class="form-control"
+                                      id="message"
+                                      rows="3"
+                                      placeholder="Write your message"></textarea>
+
+                        </div>
+
+                        <button type="button" class="btn culture-button">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<footer class="py-4">
+
+    <div class="container text-center">
+
+        <p class="mb-0">
+            Filipino Culture Gallery @ 2026
+        </p>
+
+    </div>
+
+</footer>
+
+
+<div class="modal fade"
+     id="sinulogModal"
+     tabindex="-1"
+     aria-labelledby="sinulogModalTitle"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2 class="modal-title fs-4" id="sinulogModalTitle">
+                    Sinulog Festival
+                </h2>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <img src="sinulog.jpg"
+                     class="img-fluid rounded mb-3"
+                     alt="Larger Sinulog Festival Image">
+
+                <p>
+                    Sinulog is a cultural and religious festival
+                    celebrated in Cebu. It is known for colorful costumes,
+                    drumbeats, street dancing, and devotion to the Santo Niño.
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+
+                    Close
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
